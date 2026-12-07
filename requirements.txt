@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-ollama
+fastapi
+uvicorn
+playwright
+pypdf
+python-dotenv
+sqlalchemy
+psycopg2-binary
+streamlit
